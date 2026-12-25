@@ -21,7 +21,7 @@ data/
     └── placeholder.md
 ```
 
-(if extracting from `HDB_Prices.zip`, place the 5 `.csv` files directly inside `data/1_raw/`):
+(if extracting from `HDB_Prices.zip`, place the 5 `.csv` files directly inside `data/1_raw/`)
 
 
 ## Set up dependencies
@@ -38,20 +38,7 @@ uv run jupyter lab
 ```
 Tested on Windows.
 
-## Repository Structure
-
-```text
-.
-├── 1_model_prediction.ipynb    # Model Prediction Tasks I & II
-├── 2_link_analysis.ipynb       # Link Analysis Tasks I, II & III (Bonus GNN)
-├── HTX xData Technical Test Presentation - Jeremy Tan.pptx
-├── README.md
-├── requirements.txt            # Pinned CPU-only Python dependencies
-└── data/                       # Data directory (see expected layout below)
-```
-
-
 ### Expected CPU Runtimes
 
-- `1_model_prediction.ipynb`: ~1–2 minutes
+- `1_model_prediction.ipynb`: ~3 minutes
 - `2_link_analysis.ipynb`: ~2–3 minutes (includes 130 epochs of CPU training for both GraphSAGE models)
