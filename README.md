@@ -24,38 +24,19 @@ data/
 (if extracting from `HDB_Prices.zip`, place the 5 `.csv` files directly inside `data/1_raw/`):
 
 
-## Set up depedencies
+## Set up dependencies
 (Python 3.12+, CPU-only)
 
-**Windows (PowerShell):**
+**uv:**
+[Install uv](https://docs.astral.sh/uv/getting-started/installation/)
 
+From repo root, run:
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+uv venv --python 3.12 .venv
+uv pip install -r requirements.txt
+uv run jupyter lab
 ```
-
-**macOS / Linux:**
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-> **Note:** `requirements.txt` pulls the CPU-only PyTorch wheel via `--extra-index-url https://download.pytorch.org/whl/cpu`. If installing on macOS Apple Silicon (where `+cpu` tags are omitted on PyPI), change `torch==2.8.0+cpu` to `torch==2.8.0` in `requirements.txt` before installing.
-
-## Running the Notebooks
-
-Both notebooks are fully self-contained, read directly from `data/1_raw/*.csv`, and can be executed in any order.
-
-From the repository root, run:
-
-```bash
-jupyter lab
-# or
-jupyter notebook
-```
+Tested on Windows.
 
 ## Repository Structure
 
