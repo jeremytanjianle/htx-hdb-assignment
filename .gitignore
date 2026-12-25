@@ -1,0 +1,14 @@
+# Python & Virtual Env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Optional local cache directories (keep placeholder.md tracked)
+data/2_cleaned/*
+!data/2_cleaned/placeholder.md
+data/3_graph/*
+!data/3_graph/placeholder.md
+data/3_modeling/*
+!data/3_modeling/placeholder.md

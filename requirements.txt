@@ -1,0 +1,30 @@
+# Runtime-only CPU dependencies for executing 1_model_prediction.ipynb and 2_link_analysis.ipynb
+# Python >= 3.12
+# Install with: pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core data & numerical computing
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==26.0.1
+scipy==1.18.1
+
+# Modeling & explainability
+lightgbm==4.7.0
+scikit-learn==1.10.0
+shap==0.54.1
+
+# Graph & GNN (CPU-only)
+networkx==3.7
+torch==2.8.0+cpu
+torch-geometric==2.8.1
+
+# Visualisation
+matplotlib==3.11.2
+plotly==7.2.0
+
+# Jupyter notebook execution (and marimo import emitted by Marimo export)
+ipykernel==7.4.0
+jupyter==1.1.1
+marimo==0.26.1
+nbconvert==7.18.0
